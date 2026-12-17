@@ -10,7 +10,7 @@ I'm a full-stack developer who loves building clean, scalable web applications, 
 
 <br/>
 
-[![Resume](https://img.shields.io/badge/Resume-F7DF1E?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1aXZiqI1y-N-k3ivHVrw6r-nNRtIIlOGV/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-F7DF1E?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1Ee8uVJ8CyDgtfHK8PVWmdAEasCRadpHT/view?usp=drive_link)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://adisxix.vercel.app/)
 
 ---
@@ -61,9 +61,9 @@ I'm a full-stack developer who loves building clean, scalable web applications, 
 ## 🌐 Socials:
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/adisxix)
-[![Telegram](https://img.shields.io/badge/Telegram-26A6E1?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/adisxix)
+[![Telegram](https://img.shields.io/badge/Telegram-26A6E1?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/adshxix)
 [![Snapchat](https://img.shields.io/badge/Snapchat-%23FFFC00.svg?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/adixix)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white)](https://pin.it/1yr0PvVjR)
+[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white)](https://in.pinterest.com/adishxix/)
 [![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/pt7tg0xxt5cmo96serlahnc0c?si=3bd8d519255e4c6f)
 
 ---
