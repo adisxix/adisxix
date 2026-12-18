@@ -306,13 +306,6 @@ def build_heatmap_svg(data, config):
     .dot-red {{ fill: #FF5F56; }}
     .dot-yellow {{ fill: #FFBD2E; }}
     .dot-green {{ fill: #27C93F; }}
-    .title-text {{
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      fill: #F0F6FC;
-    }}
     .stats-summary {{
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 11px;
@@ -373,8 +366,7 @@ def build_heatmap_svg(data, config):
   <circle cx="36" cy="18" r="5" class="dot-yellow" />
   <circle cx="52" cy="18" r="5" class="dot-green" />
 
-  <!-- Title & Headline Stats -->
-  <text x="76" y="22" class="title-text">CONTRIBUTIONS</text>
+  <!-- Headline Stats -->
   <text x="{card_width - 25}" y="22" class="stats-summary" text-anchor="end">
     <tspan class="stats-strong">{total_past_year:,}</tspan> in last 12 months · <tspan class="stats-strong">{total_lifetime:,}</tspan> lifetime · <tspan class="stats-strong">{longest_streak}d</tspan> max streak
   </text>

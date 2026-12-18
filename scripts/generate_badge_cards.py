@@ -527,17 +527,6 @@ def build_about_card(session, cache):
       stroke-width: 1.5;
       rx: 10px;
     }}
-    .terminal-header {{
-      fill: #161B22;
-      stroke: #30363D;
-      stroke-width: 1;
-    }}
-    .card-title {{
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      fill: #F0F6FC;
-    }}
     .about-text {{
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 13.5px;
@@ -572,7 +561,7 @@ def build_about_card(session, cache):
 {master_inner}
 </svg>
 """
-        fname = f"about-{s['index']}.svg"
+        fname = f"about-box-{s['index']}.svg"
         with open(SLICES_DIR / fname, "w", encoding="utf-8") as f:
             f.write(slice_svg)
         slice_outputs.append({

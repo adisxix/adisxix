@@ -9,7 +9,7 @@
 # 🙋‍♂️ About Me
 
 <div align="center">
-<a href="https://drive.google.com/file/d/1Ee8uVJ8CyDgtfHK8PVWmdAEasCRadpHT/view?usp=drive_link"><img src="./assets/slices/about-0.svg" width="14%" alt="Resume" /></a><a href="https://adisxix.vercel.app/"><img src="./assets/slices/about-1.svg" width="15%" alt="Portfolio" /></a><img src="./assets/slices/about-2.svg" width="71%" alt="" />
+<a href="https://drive.google.com/file/d/1Ee8uVJ8CyDgtfHK8PVWmdAEasCRadpHT/view?usp=drive_link"><img src="./assets/slices/about-box-0.svg" width="14%" alt="Resume" /></a><a href="https://adisxix.vercel.app/"><img src="./assets/slices/about-box-1.svg" width="15%" alt="Portfolio" /></a><img src="./assets/slices/about-box-2.svg" width="71%" alt="" />
 </div>
 
 <br/>
@@ -31,9 +31,21 @@
 # 📊 GitHub Stats
 
 <div align="center">
+
+<p align="left">
+  <b>CONTRIBUTIONS</b>
+</p>
+
 <img src="./assets/contribution-heatmap.svg" alt="Aditya Sharma - GitHub Contribution Heatmap" width="100%" />
-<br/>
+
+<br/><br/>
+
+<p align="left">
+  <b>METRICS</b>
+</p>
+
 <img src="./assets/github-stats.svg" alt="Aditya Sharma - GitHub Statistics" width="100%" />
+
 </div>
 
 <br/>
