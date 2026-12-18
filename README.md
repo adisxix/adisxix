@@ -38,8 +38,6 @@
 
 <img src="./assets/contribution-heatmap.svg" alt="Aditya Sharma - GitHub Contribution Heatmap" width="100%" />
 
-<br/><br/>
-
 <p align="left">
   <b>METRICS</b>
 </p>
