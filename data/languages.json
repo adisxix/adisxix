@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-18T18:50:17.378083+00:00",
+  "total_bytes": 1948386,
+  "repos_analyzed": 20,
+  "languages": [
+    {
+      "name": "JavaScript",
+      "bytes": 907338,
+      "percentage": 46.6
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 413992,
+      "percentage": 21.2
+    },
+    {
+      "name": "Python",
+      "bytes": 346567,
+      "percentage": 17.8
+    },
+    {
+      "name": "HTML",
+      "bytes": 142985,
+      "percentage": 7.3
+    },
+    {
+      "name": "CSS",
+      "bytes": 136787,
+      "percentage": 7.0
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 717,
+      "percentage": 0.0
+    }
+  ]
+}

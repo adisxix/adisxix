@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="124.6 0 133.5 176" width="133.5" height="176" preserveAspectRatio="none">
+  <defs>
+    <clipPath id="subtleGlowAbout_clip_0"><rect x="20.00" y="128.00" width="97.50" height="28.00" rx="6" ry="6" /></clipPath>
+    <clipPath id="subtleGlowAbout_clip_1"><rect x="131.23" y="128.00" width="120.25" height="28.00" rx="6" ry="6" /></clipPath>
+  </defs>
+
+  <style>
+    .terminal-bg {
+      fill: #0D1117;
+      stroke: #30363D;
+      stroke-width: 1.5;
+      rx: 10px;
+    }
+    .terminal-header {
+      fill: #161B22;
+      stroke: #30363D;
+      stroke-width: 1;
+    }
+    .card-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      fill: #F0F6FC;
+    }
+    .about-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13.5px;
+      font-weight: 400;
+      fill: #C9D1D9;
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="888" height="174" class="terminal-bg" />
+
+  <!-- Top Strip Header (no window buttons) -->
+  <path d="M 1 11 A 10 10 0 0 1 11 1 L 879 1 A 10 10 0 0 1 889 11 L 889 36 L 1 36 Z" class="terminal-header" />
+
+  <!-- Bio Text -->
+  <text x="20" y="64" class="about-text">I&#x27;m a full-stack developer who loves building clean, scalable web applications, from pixel-perfect frontends to robust backends. I enjoy</text>
+  <text x="20" y="85" class="about-text">turning real-world problems into fast, user-friendly products, and I&#x27;m always learning, refining my skills across the entire web stack</text>
+  <text x="20" y="106" class="about-text">with a focus on performance and user experience. Ask me about full-stack engineering, web development, or anything JavaScript.</text>
+
+  <!-- Action Badges -->
+  <a href="https://drive.google.com/file/d/1Ee8uVJ8CyDgtfHK8PVWmdAEasCRadpHT/view?usp=drive_link" target="_blank"><g clip-path="url(#subtleGlowAbout_clip_0)"><svg x="20.00" y="128.00" xmlns="http://www.w3.org/2000/svg" width="97.5" height="28" role="img" aria-label="RESUME"><title>RESUME</title><g shape-rendering="crispEdges"><rect width="97.5" height="28" fill="#f7df1e"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><svg x="9" y="7" width="14" height="14" viewBox="0 0 24 24" fill="black"><path d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"/></svg><text transform="scale(.1)" x="587.5" y="175" textLength="535" font-weight="bold" fill="#333">RESUME</text></g></svg></g></a>
+  <a href="https://adisxix.vercel.app/" target="_blank"><g clip-path="url(#subtleGlowAbout_clip_1)"><svg x="131.23" y="128.00" xmlns="http://www.w3.org/2000/svg" width="120.25" height="28" role="img" aria-label="PORTFOLIO"><title>PORTFOLIO</title><g shape-rendering="crispEdges"><rect width="120.25" height="28" fill="#000000"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><svg x="9" y="7" width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="m12 1.608 12 20.784H0Z"/></svg><text transform="scale(.1)" x="701.25" y="175" textLength="762.5" font-weight="bold">PORTFOLIO</text></g></svg></g></a>
+</svg>
