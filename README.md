@@ -31,21 +31,9 @@
 # 📊 GitHub Stats
 
 <div align="center">
-
-<p align="left">
-  <b>CONTRIBUTIONS</b>
-</p>
-
 <img src="./assets/contribution-heatmap.svg" alt="Aditya Sharma - GitHub Contribution Heatmap" width="100%" />
-
 <br/>
-
-<p align="left">
-  <b>METRICS</b>
-</p>
-
 <img src="./assets/github-stats.svg" alt="Aditya Sharma - GitHub Statistics" width="100%" />
-
 </div>
 
 <br/>

@@ -458,7 +458,7 @@ def build_about_card(session, cache):
         "full-stack engineering, web development, or anything JavaScript."
     )
     lines = textwrap.wrap(about_text, width=136)
-    text_y_start = HEADER_HEIGHT + 28
+    text_y_start = 34
     line_step = 21
     text_xml_parts = []
     for i, ln in enumerate(lines):
@@ -548,9 +548,6 @@ def build_about_card(session, cache):
 
   <!-- Container -->
   <rect x="1" y="1" width="{CARD_WIDTH - 2}" height="{card_height - 2}" class="terminal-bg" />
-
-  <!-- Top Strip Header (no window buttons) -->
-  <path d="M 1 11 A 10 10 0 0 1 11 1 L {CARD_WIDTH - 11} 1 A 10 10 0 0 1 {CARD_WIDTH - 1} 11 L {CARD_WIDTH - 1} {HEADER_HEIGHT} L 1 {HEADER_HEIGHT} Z" class="terminal-header" />
 
   <!-- Bio Text -->
   {text_xml}
